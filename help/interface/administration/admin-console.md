@@ -67,49 +67,49 @@ Admin Console提供三个主要管理角色，每个角色都具有特定的访�
 
 | 帮助链接 | 描述 |
 | ------- | ------ |
-| [设置标识和单点登录](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/set-up-identity-with-sso.html) | **[!UICONTROL Admin Console]** > **[!UICONTROL 设置]** <br>了解如何使用不同的ID类型设置用户的帐户，无论是否使用单点登录(SSO)。 为Adobe软件设置SSO，配置SAML设置，并检查最常见的问题和错误。 |
-| [通过目录信任设置组织](https://helpx.adobe.com/business/enterprise/directories-domains-access/directory-trusting/directory-trusting-overview.html) | 针对其他组织已声明的域验证您的用户。 有关查找和切换组织的信息，请参阅CX Enterprise中的[组织](organizations.md)。 |
-| [身份验证设置](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/manage-authentication-settings.html) | Admin Console支持多种密码保护级别和策略以确保安全性。 您可以指定密码保护级别，以应用到组织中的所有用户。 |
-| [隐私和安全联系人](https://helpx.adobe.com/business/enterprise/setup-onboarding/explore-adobe-admin-console/add-security-contacts.html) | 保护组织和用户的数据。 如果发生涉及我们软件解决方案的安全事件，我们会将通知发送给相应的合规专员。 企业拥有专门负责数据保护、完整性和其他法规遵从性事务的人员。 因此，此类人员的联系信息对于确保在发生安全事件时及时通知至关重要。 |
+| [设置标识和单点登录](https://helpx.adobe.com/cn/business/enterprise/identity-sso/set-up-identity/set-up-identity-with-sso.html) | **[!UICONTROL Admin Console]** > **[!UICONTROL 设置]** <br>了解如何使用不同的ID类型设置用户的帐户，无论是否使用单点登录(SSO)。 为Adobe软件设置SSO，配置SAML设置，并检查最常见的问题和错误。 |
+| [通过目录信任设置组织](https://helpx.adobe.com/cn/business/enterprise/directories-domains-access/directory-trusting/directory-trusting-overview.html) | 针对其他组织已声明的域验证您的用户。 有关查找和切换组织的信息，请参阅CX Enterprise中的[组织](organizations.md)。 |
+| [身份验证设置](https://helpx.adobe.com/cn/business/enterprise/identity-sso/set-up-identity/manage-authentication-settings.html) | Admin Console支持多种密码保护级别和策略以确保安全性。 您可以指定密码保护级别，以应用到组织中的所有用户。 |
+| [隐私和安全联系人](https://helpx.adobe.com/cn/business/enterprise/setup-onboarding/explore-adobe-admin-console/add-security-contacts.html) | 保护组织和用户的数据。 如果发生涉及我们软件解决方案的安全事件，我们会将通知发送给相应的合规专员。 企业拥有专门负责数据保护、完整性和其他法规遵从性事务的人员。 因此，此类人员的联系信息对于确保在发生安全事件时及时通知至关重要。 |
 
 ### 用户管理 {#user-management}
 
 | 帮助链接 | 描述 |
 | ------- | ------- |
-| [重置您的Adobe ID](https://helpx.adobe.com/account/individual/sign-in-and-security/security-and-recovery/cant-sign-in-to-adobe-account.html) | 注销，然后单击&#x200B;**[!UICONTROL 获取登录帮助]** > **[!UICONTROL 重置密码]**。 |
-| [管理多个用户](https://helpx.adobe.com/business/enterprise/users/users-and-groups/bulk-upload-users.html) | **[!UICONTROL Admin Console]** > **[!UICONTROL 用户]** <br>了解如何通过CSV批量上传到Admin Console来管理多个用户。 |
-| [标识类型](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/identity-types.html) | 身份类型允许组织对用户的帐户和数据进行不同级别的控制。 您选择的身份模型会影响组织存储和共享资产的方式。 虽然Federated ID和Enterprise ID模型由组织创建和管理，但Adobe ID由个人创建和管理。 |
-| [用户同步工具](https://helpx.adobe.com/business/enterprise/users/users-and-groups/user-sync.html) (UST) | Adobe用户同步工具是一个桌面应用程序，用于在组织的身份管理系统（如Active Directory）和Adobe Admin Console之间自动同步用户数据。 借助该工具，管理员可以简化各种Adobe产品中的用户配置、更新和停用操作。 |
+| [重置您的Adobe ID](https://helpx.adobe.com/cn/account/individual/sign-in-and-security/security-and-recovery/cant-sign-in-to-adobe-account.html) | 注销，然后单击&#x200B;**[!UICONTROL 获取登录帮助]** > **[!UICONTROL 重置密码]**。 |
+| [管理多个用户](https://helpx.adobe.com/cn/business/enterprise/users/users-and-groups/bulk-upload-users.html) | **[!UICONTROL Admin Console]** > **[!UICONTROL 用户]** <br>了解如何通过CSV批量上传到Admin Console来管理多个用户。 |
+| [标识类型](https://helpx.adobe.com/cn/business/enterprise/identity-sso/set-up-identity/identity-types.html) | 身份类型允许组织对用户的帐户和数据进行不同级别的控制。 您选择的身份模型会影响组织存储和共享资产的方式。 虽然Federated ID和Enterprise ID模型由组织创建和管理，但Adobe ID由个人创建和管理。 |
+| [用户同步工具](https://helpx.adobe.com/cn/business/enterprise/users/users-and-groups/user-sync.html) (UST) | Adobe用户同步工具是一个桌面应用程序，用于在组织的身份管理系统（如Active Directory）和Adobe Admin Console之间自动同步用户数据。 借助该工具，管理员可以简化各种Adobe产品中的用户配置、更新和停用操作。 |
 | [查看用户详细信息（管理工具）](admin-tool.md) | 在[!UICONTROL 管理工具]中查看所有CX Enterprise用户和策略的可排序和可过滤列表，以及详细信息。 |
 
 ### 报告和日志 {#reports-and-logs}
 
 | 帮助链接 | 描述 |
 | ------- | ------- |
-| [审核日志](https://helpx.adobe.com/business/enterprise/reports-logs/audit-logs.html) | **[!UICONTROL 分析]** > **[!UICONTROL 日志]** > **[!UICONTROL 审核日志]** <br>跟踪Admin Console中所做的所有更改。 |
+| [审核日志](https://helpx.adobe.com/cn/business/enterprise/reports-logs/audit-logs.html) | **[!UICONTROL 分析]** > **[!UICONTROL 日志]** > **[!UICONTROL 审核日志]** <br>跟踪Admin Console中所做的所有更改。 |
 
 ## 特定于应用程序的资源 {#application-specific-resources}
 
 这些链接可帮助您查找特定CX Enterprise应用程序的管理信息。
 
-* [Analytics](https://experienceleague.adobe.com/en/docs/analytics/admin/admin-console/home)
+* [Analytics](https://experienceleague.adobe.com/zh-hans/docs/analytics/admin/admin-console/home)
 * [Customer Journey Analytics](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/technotes/access-control)
-* [Audience Manager](https://experienceleague.adobe.com/en/docs/audience-manager/user-guide/features/administration/admin-console-migration)
+* [Audience Manager](https://experienceleague.adobe.com/zh-hans/docs/audience-manager/user-guide/features/administration/admin-console-migration)
 * [Campaign v8](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/permissions/gs-permissions)
-* [Campaign Standard](https://experienceleague.adobe.com/en/docs/campaign-web/acs-to-ac/user-management-acs)
-* [Commerce](https://experienceleague.adobe.com/en/docs/commerce-admin/start/admin/ims/adobe-ims-config)
-* [Dynamic Media Classic](https://experienceleague.adobe.com/en/docs/dynamic-media-classic/using/setup/administration-setup#user_administration)
+* [Campaign Standard](https://experienceleague.adobe.com/zh-hans/docs/campaign-web/acs-to-ac/user-management-acs)
+* [Commerce](https://experienceleague.adobe.com/zh-hans/docs/commerce-admin/start/admin/ims/adobe-ims-config)
+* [Dynamic Media Classic](https://experienceleague.adobe.com/zh-hans/docs/dynamic-media-classic/using/setup/administration-setup#user_administration)
 * [Experience Manager as a Cloud Service](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-cloud-service/content/onboarding/journey/admin-console)
-* [Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/access-control/ui/overview)和[数据收集](https://experienceleague.adobe.com/en/docs/experience-platform/tags/admin/user-permissions)
-* [GenStudio for Performance Marketing](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/intro/product-provisioning)
-* [Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/access-control/permissions)
-* [Journey Optimizer B2B Edition](https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/admin/user-management)
-* [Journey Orchestration](https://experienceleague.adobe.com/en/docs/journeys/using/starting-with-journeys/access-management)（旧版）
-* [Marketo Engage](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)
-* [Marketo Measure](https://experienceleague.adobe.com/en/docs/marketo-measure/using/configuration-and-setup/getting-started-with-marketo-measure/adobe-admin-console-setup)
-* [Marketing Campaign Analytics](https://experienceleague.adobe.com/en/docs/marketing-campaign-analytics/using/data-governance/access-controls)
-* [目标](https://experienceleague.adobe.com/en/docs/target/using/administer/start-target)
-* [Workfront](https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/add-users/create-manage-users/admin-console)
+* [Experience Platform](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/access-control/ui/overview)和[数据收集](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/tags/admin/user-permissions)
+* [GenStudio for Performance Marketing](https://experienceleague.adobe.com/zh-hans/docs/genstudio-for-performance-marketing/user-guide/intro/product-provisioning)
+* [Journey Optimizer](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer/using/access-control/permissions)
+* [Journey Optimizer B2B Edition](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-b2b/user/admin/user-management)
+* [Journey Orchestration](https://experienceleague.adobe.com/zh-hans/docs/journeys/using/starting-with-journeys/access-management)（旧版）
+* [Marketo Engage](https://experienceleague.adobe.com/zh-hans/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)
+* [Marketo Measure](https://experienceleague.adobe.com/zh-hans/docs/marketo-measure/using/configuration-and-setup/getting-started-with-marketo-measure/adobe-admin-console-setup)
+* [Marketing Campaign Analytics](https://experienceleague.adobe.com/zh-hans/docs/marketing-campaign-analytics/using/data-governance/access-controls)
+* [目标](https://experienceleague.adobe.com/zh-hans/docs/target/using/administer/start-target)
+* [Workfront](https://experienceleague.adobe.com/zh-hans/docs/workfront/using/administration-and-setup/add-users/create-manage-users/admin-console)
 
 所有Admin Console应用程序的大多数Adobe帮助都位于[企业和团队管理指南](https://helpx.adobe.com/cn/enterprise/admin-guide.html)中。
 

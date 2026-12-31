@@ -66,7 +66,7 @@ ht-degree: 11%
 | --- | --- |
 | [!UICONTROL 名称] | 用户的名字和姓氏。 Select可查看详细信息的用户名。 |
 | [!UICONTROL 电子邮件] | 与用户帐户关联的电子邮件地址。 |
-| [!UICONTROL ID 类型] | 用户帐户的身份标识类型。 若要了解详细信息，请参阅Adobe Admin Console中的[标识类型](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/identity-types.html)。 |
+| [!UICONTROL ID 类型] | 用户帐户的身份标识类型。 若要了解详细信息，请参阅Adobe Admin Console中的[标识类型](https://helpx.adobe.com/cn/business/enterprise/identity-sso/set-up-identity/identity-types.html)。 |
 | [!UICONTROL 解决方案] | 用户可以访问的CX Enterprise应用程序。 |
 | [!UICONTROL 上次登录] | 用户最近登录CX Enterprise的时间和日期。 |
 
@@ -100,7 +100,7 @@ ht-degree: 11%
 * 名称
 * 电子邮件地址
 * 用户名。 Federated ID帐户可以使用与电子邮件地址不同的用户名。
-* [身份标识类型](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/identity-types.html)
+* [身份标识类型](https://helpx.adobe.com/cn/business/enterprise/identity-sso/set-up-identity/identity-types.html)
 * 国家/地区
 * 上次登录
 
@@ -189,4 +189,4 @@ ht-degree: 11%
 
 ## 有关此主题的更多帮助 {#more-help}
 
-* [在Adobe Admin Console中管理用户](https://helpx.adobe.com/business/enterprise/users/understand-user-management/user-management-overview.html)
+* [在Adobe Admin Console中管理用户](https://helpx.adobe.com/cn/business/enterprise/users/understand-user-management/user-management-overview.html)
