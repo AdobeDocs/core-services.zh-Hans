@@ -5,21 +5,21 @@ breadcrumb-title: CX Enterprise界面和管理
 title: CX Enterprise界面和管理指南
 description: 了解CX Enterprise界面和管理。 浏览有关AI、管理、共享服务、数据收集、Cookie、发行说明和常见问题解答的主题。
 index: true
-source-git-commit: 8a12be4ae959319068585c1593d2ddfe24ffc0c3
+source-git-commit: fd34ce3c983478c3efe2358b6fc90b30574936ce
 workflow-type: tm+mt
 source-wordcount: '214'
-ht-degree: 57%
+ht-degree: 59%
 ---
 # CX Enterprise界面和管理 {#interface}
 
 + [CX Enterprise界面和管理](/help/interface/home.md)
 + 快速入门 {#get-started}
-  + [开始使用CX Enterprise](/help/interface/get-started-using-cxe.md)
+  + [开始使用 CX Enterprise](/help/interface/get-started-using-cxe.md)
 + 管理 {#administration}
   + [帐户偏好设置和通知](/help/interface/features/account-preferences.md)
   + [浏览器和语言支持](/help/interface/browser-language.md)
   + [用户和产品管理](/help/interface/administration/admin-console.md)
-  + [管理工具](/help/interface/administration/admin-tool-experience-cloud.md)
+  + [管理工具](/help/interface/administration/admin-tool.md)
   + [组织和帐户关联](/help/interface/administration/organizations.md)
   + [集成](/help/interface/administration/integrations.md)
   + [统一搜索](/help/interface/features/search.md)

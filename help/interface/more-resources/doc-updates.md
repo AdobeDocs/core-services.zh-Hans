@@ -36,7 +36,7 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ecde38a8abc308acc666c6a0cb321c716921d2da
+source-git-commit: 9c7dcad8306e5407879e6cdb689a755728827e56
 workflow-type: tm+mt
 source-wordcount: '872'
 ht-degree: 35%
@@ -116,7 +116,7 @@ CX Enterprise中[代理AI的更新](https://experienceleague.adobe.com/zh-hans/d
 ## 2021年10月28日
 
 | 功能 | 描述 |
-| ------- | ------- |
+| --- | --- |
 | 主页 | CX Enterprise主页页脚信息已移至用户个人资料卡，包括法律声明和偏好设置中的语言选择。 |
 | AEP 仪表板 | [!DNL Helios Lite] 在 Experience Platform 小组件创建工作流程中提供图表建议。 给定数据选择（当前为单变量数据选择），helios 会推荐适当的可视化视图来显示该数据选择。 |
 | AEP 仪表板 | [!DNL Instory] 为图表提供基于机器学习的书面叙述和标题。 它在 AEP 仪表板页面中的图表上添加相关要点，指出图表数据中的主要变化和事件。 |
@@ -124,7 +124,7 @@ CX Enterprise中[代理AI的更新](https://experienceleague.adobe.com/zh-hans/d
 ## 2021年10月13日
 
 | 功能 | 描述 |
-| ------- | ------- |
+| --- | --- |
 | 统一搜索 | 统一搜索仍会将对象类型添加到搜索索引。 在此更新中，全局搜索现在可以跨 Experience League 内容和以下 Journey Optimizer 对象类型进行搜索： <ul><li>数据集</li><li>目标</li><li>查询</li><li>架构</li><li>区段</li><li>源</li><li>产品建议</li><li>组件</li><li>消息</li><li>历程</li></ul> |
 | 产品使用情况数据同意 | 首次登录时，您需要提交偏好设置来设定Adobe如何根据您的CX Enterprise产品使用情况数据为您提供有用的个性化内容，例如教程、指南、快速提示、推荐、学习视频等。 此请求还包括更新您对在 <https://experience.adobe.com/preferences> 上收集和使用这些数据的偏好设置。 |
 
@@ -146,7 +146,7 @@ CX Enterprise中[代理AI的更新](https://experienceleague.adobe.com/zh-hans/d
 
 ## 2020年8月19日
 
-更新了[查看CX Enterprise用户详细信息（管理工具）](../administration/admin-tool-experience-cloud.md)以及策略信息。
+更新了[查看CX Enterprise用户详细信息（管理工具）](../administration/admin-tool.md)以及策略信息。
 
 ## 2020年5月19日
 
@@ -165,7 +165,7 @@ CX Enterprise中[代理AI的更新](https://experienceleague.adobe.com/zh-hans/d
 
 ## 2020年2月20日
 
-添加了[查看CX Enterprise用户详细信息（管理工具）](../administration/admin-tool-experience-cloud.md)。
+添加了[查看CX Enterprise用户详细信息（管理工具）](../administration/admin-tool.md)。
 
 ## 更新日期：2018年9月5日
 
@@ -210,4 +210,3 @@ CX Enterprise中[代理AI的更新](https://experienceleague.adobe.com/zh-hans/d
 ## 2014年5月22
 
 添加了有关[受众](../services/audiences/overview.md)的文档
-
